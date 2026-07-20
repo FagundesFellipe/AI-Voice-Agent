@@ -9,5 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
-# Exemples Projects
+# Template Projects
 helpers
+
+# AI Agents Code
+.agents
+.claude
+
